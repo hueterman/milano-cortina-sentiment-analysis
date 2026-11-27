@@ -1,0 +1,23 @@
+# Secrets and credentials
+.env
+*.key
+secrets.*
+client_secret*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw (non-anonymised) data and intermediate files
+milano_cortina_comments.csv
+comments_classified.csv
+comments_clean.csv

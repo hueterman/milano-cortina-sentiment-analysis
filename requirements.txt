@@ -1,0 +1,13 @@
+# Analysis was run on Google Colab (Python 3, TensorFlow/Keras 3). Pin versions after your own environment check.
+google-api-python-client
+emoji
+nltk
+pandas
+numpy
+scipy
+scikit-learn
+statsmodels
+matplotlib
+tensorflow
+transformers
+torch
